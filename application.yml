@@ -1,0 +1,5 @@
+company:
+  name: ABC Technologies
+
+common:
+  message: Welcome to Microservices Application
